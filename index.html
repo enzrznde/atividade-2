@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de Triagem - Missão Marte 2030</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Triagem de Astronautas</h1>
+    <p class="subtitle">Missão Marte 2030 - Agência Espacial Brasileira</p>
+
+    <!-- FORMULÁRIO -->
+    <div class="form-group">
+        <label>Nome:</label>
+        <input type="text" id="nome">
+    </div>
+
+    <div class="form-group">
+        <label>Idade:</label>
+        <input type="number" id="idade">
+    </div>
+
+    <div class="form-group">
+        <label>Horas de Voo:</label>
+        <input type="number" id="horasVoo">
+    </div>
+
+    <div class="form-group">
+        <label>Nota Psicológica:</label>
+        <input type="number" id="notaPsico" step="0.1">
+    </div>
+
+    <button onclick="adicionarCandidato()">Adicionar Candidato</button>
+    <button onclick="exibirResultados()" class="btn-green">Mostrar Resultados</button>
+
+    <p id="resultado"></p>
+
+    <!-- RESULTADOS -->
+    <div id="resultsContainer" class="results-container">
+
+        <h2>Resultados</h2>
+
+        <div class="columns-row">
+            <div class="column">
+                <h3>Aptos</h3>
+                <div id="aptosColumn"></div>
+            </div>
+
+            <div class="column">
+                <h3>Inaptos</h3>
+                <div id="inaptosColumn"></div>
+            </div>
+        </div>
+
+        <div class="columns-row-3">
+            <div class="column">
+                <h3>+30 anos</h3>
+                <div id="maiorIdadeColumn"></div>
+            </div>
+
+            <div class="column">
+                <h3>+2000h</h3>
+                <div id="maiorVooColumn"></div>
+            </div>
+
+            <div class="column">
+                <h3> Psico > 8</h3>
+                <div id="maiorPsicoColumn"></div>
+            </div>
+        </div>
+
+        <!-- ESTATÍSTICAS -->
+        <div class="column stats">
+            <h3>Estatísticas</h3>
+            <p>Total: <span id="totalCandidatos">0</span></p>
+            <p>Taxa: <span id="taxaAprovacao">0%</span></p>
+            <p>Idade Média: <span id="idadeMedia">0</span></p>
+            <p>Horas Média: <span id="vooMedia">0</span></p>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
